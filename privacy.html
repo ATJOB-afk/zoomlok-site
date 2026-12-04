@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — ZoomLok Studio (ซูมโลก)</title>
+  <style>
+    :root { --bg: #07191e; --card: #0d252c; --accent: #d4a353; --text: #f3f7f8; --muted: #9eb5bc; }
+    body { margin: 0; font-family: system-ui, -apple-system, 'Noto Sans Thai', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 44px 24px 64px; }
+    h1 { font-size: 28px; margin-bottom: 4px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    .card { background: var(--card); border: 1px solid rgba(212,163,83,.28); border-radius: 12px; padding: 24px; margin-bottom: 18px; }
+    h2 { color: var(--accent); font-size: 19px; margin-top: 0; }
+    a { color: #facc15; }
+    code { background: rgba(255,255,255,.08); padding: 2px 6px; border-radius: 4px; font-size: 90%; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <p><a href="./index.html">&larr; Back to ZoomLok Studio</a></p>
+    <h1>Privacy Policy / นโยบายความเป็นส่วนตัว</h1>
+    <p class="meta">Effective Date: December 4, 2026 • Application: ZoomLok Studio (ซูมโลก) — First-Party Creator Tool</p>
+
+    <section class="card">
+      <h2>1. Scope &amp; Operator / ขอบเขตการใช้งาน</h2>
+      <p>
+        <strong>ZoomLok Studio</strong> is a private, first-party creator workflow application operated exclusively by the owner of
+        the <strong>ZoomLok (ซูมโลก)</strong> social media channels. It is not offered as a public multi-user service and does not
+        collect, sell, or share personal data from external public visitors.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. Data Accessed via Official Platform APIs / ข้อมูลที่เข้าถึงผ่าน API ทางการ</h2>
+      <p>Only after explicit OAuth 2.0 authorization by the ZoomLok channel owner, the application accesses the minimum scopes required:</p>
+      <ul>
+        <li><strong>Google / YouTube API Services:</strong> Video upload and scheduling metadata (<code>youtube.upload</code>), own-channel video metadata &amp; statistics (<code>youtube.readonly</code>), and own-channel performance analytics (<code>yt-analytics.readonly</code>). ZoomLok Studio's use and transfer of information received from Google APIs adheres strictly to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+        <li><strong>Meta / Facebook Graph API:</strong> Authorized Facebook Page list, Page Reels and Video publishing/scheduling (<code>pages_show_list</code>, <code>pages_manage_posts</code>, <code>pages_read_engagement</code>), and Page video insights (<code>read_insights</code>).</li>
+        <li><strong>TikTok Open API:</strong> Authorized creator profile basics (<code>user.info.basic</code>), own video statistics (<code>video.list</code>), and video upload/publishing (<code>video.upload</code>, <code>video.publish</code>).</li>
+      </ul>
+      <p>No private messages, personal contact lists, passwords, or third-party viewer identities are accessed or stored.</p>
+    </section>
+
+    <section class="card">
+      <h2>3. Storage, Security &amp; Retention / การจัดเก็บและความปลอดภัย</h2>
+      <ul>
+        <li>OAuth access tokens and refresh tokens are stored strictly in owner-only restricted local files (<code>chmod 600</code>) and are never published to public repositories.</li>
+        <li>Aggregated video performance statistics (views, likes, comments, shares, watch time, retention) are retained privately solely for improving ZoomLok educational content.</li>
+        <li>We never sell, rent, advertise against, or transfer API data to any third party.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="data-deletion">
+      <h2>4. Access Revocation &amp; Data Deletion / การยกเลิกสิทธิ์และลบข้อมูล</h2>
+      <p>
+        The authorized account owner can revoke permissions at any time from Google Account Security, Facebook Business Integrations,
+        or TikTok Connected Apps settings, and permanently delete all local tokens and analytics snapshots.
+        Full instructions are available on our <a href="./data-deletion.html">User Data Deletion page</a>.
+      </p>
+      <p>See also: <a href="./terms.html">Terms of Service</a></p>
+    </section>
+  </main>
+</body>
+</html>

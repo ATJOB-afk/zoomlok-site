@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>User Data Deletion Instructions — ZoomLok Studio (ซูมโลก)</title>
+  <style>
+    :root { --bg: #07191e; --card: #0d252c; --accent: #d4a353; --text: #f3f7f8; --muted: #9eb5bc; }
+    body { margin: 0; font-family: system-ui, -apple-system, 'Noto Sans Thai', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 44px 24px 64px; }
+    h1 { font-size: 28px; margin-bottom: 4px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    .card { background: var(--card); border: 1px solid rgba(212,163,83,.28); border-radius: 12px; padding: 24px; margin-bottom: 18px; }
+    h2 { color: var(--accent); font-size: 19px; margin-top: 0; }
+    a { color: #facc15; }
+    code { background: rgba(255,255,255,.08); padding: 2px 6px; border-radius: 4px; font-size: 90%; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <p><a href="./index.html">&larr; Back to ZoomLok Studio</a></p>
+    <h1>User Data Deletion Instructions / วิธีขอลบข้อมูลและยกเลิกการเชื่อมต่อ</h1>
+    <p class="meta">Application: ZoomLok Studio (ซูมโลก) • Compliance URL for Meta, Google &amp; TikTok</p>
+
+    <section class="card">
+      <h2>How ZoomLok Studio Handles Data</h2>
+      <p>
+        ZoomLok Studio does not store any third-party user data on external servers. OAuth tokens and aggregated channel analytics
+        exist solely on the channel owner's private local workspace.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Step-by-Step Data Deletion &amp; Revocation</h2>
+      <ol>
+        <li><strong>Meta / Facebook:</strong> Open Facebook &rarr; <em>Settings &amp; Privacy</em> &rarr; <em>Settings</em> &rarr; <em>Business Integrations</em> (or <em>Apps and Websites</em>) &rarr; select <strong>ZoomLok Studio</strong> &rarr; click <strong>Remove</strong>.</li>
+        <li><strong>Google / YouTube:</strong> Open <a href="https://myaccount.google.com/permissions">Google Account Permissions</a> &rarr; select <strong>ZoomLok Studio</strong> &rarr; click <strong>Remove Access</strong>.</li>
+        <li><strong>TikTok:</strong> Open TikTok App &rarr; <em>Settings and privacy</em> &rarr; <em>Security and permissions</em> &rarr; <em>Apps and services permissions</em> &rarr; remove <strong>ZoomLok Studio</strong>.</li>
+        <li><strong>Local Workspace Purge:</strong> Delete the local token file <code>ZoomLok/.secrets/tokens.json</code> and cached analytics reports under <code>ZoomLok/data/</code> to erase 100% of stored tokens and metrics immediately.</li>
+      </ol>
+      <p>For inquiries, see our <a href="./privacy.html">Privacy Policy</a> and <a href="./terms.html">Terms of Service</a>.</p>
+    </section>
+  </main>
+</body>
+</html>
